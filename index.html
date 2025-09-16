@@ -1,0 +1,463 @@
+      
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正策律师事务所 - JOINTP-WIN</title>
+    <!-- Tailwind CSS v3 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f2a5c',
+                        secondary: '#1e40af',
+                        accent: '#3b82f6',
+                        light: '#f8fafc',
+                        dark: '#1e293b',
+                        muted: '#64748b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'card': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+                        'card-hover': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+            }
+            .transition-custom {
+                transition: all 0.3s ease;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- 公司标志 -->
+            <div class="flex items-center">
+                <div class="flex items-center">
+                    <img src="https://p11-doubao-search-sign.byteimg.com/labis/0591db6049691f6b5bdd1a775ab8f810~tplv-be4g95zd3a-image.jpeg?rk3s=542c0f93&x-expires=1763099571&x-signature=K6aY33w4ia9Rp6bk5TAh2kvnYFw%3D" alt="正策律师事务所" class="h-8 w-auto mr-2">
+                    <div>
+                        <h1 class="text-lg font-bold text-primary">JOINT-WIN</h1>
+                        <p class="text-xs text-gray-600">正策</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 语言切换 -->
+            <div class="flex items-center">
+                <button id="langToggle" class="text-sm text-gray-600 hover:text-primary transition-custom mr-4">
+                    EN
+                </button>
+                
+                <!-- 菜单按钮 -->
+                <button id="menuToggle" class="text-gray-600 hover:text-primary transition-custom">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- 导航菜单 (默认隐藏) -->
+        <nav id="mainNav" class="hidden bg-white border-t border-slate-100 shadow-inner">
+            <div class="container mx-auto px-4 py-2">
+                <ul class="space-y-2">
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-home mr-2"></i>首页
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-building mr-2"></i>关于我们
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-briefcase mr-2"></i>专业领域
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-users mr-2"></i>律师团队
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-newspaper-o mr-2"></i>正策动态
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-file-text-o mr-2"></i>法律研究
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 hover:text-primary rounded-lg transition-custom flex items-center">
+                            <i class="fa fa-envelope mr-2"></i>联系我们
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main>
+        <!-- 首页内容 -->
+        <section id="homePage" class="block">
+            <!-- 横幅区域 -->
+            <div class="relative overflow-hidden">
+                <img src="https://p3-doubao-search-sign.byteimg.com/labis/6285ca0535bda28931e72a48abede007~tplv-be4g95zd3a-image.jpeg?rk3s=542c0f93&x-expires=1763099560&x-signature=pmGqMp%2Bv2V3rNiIhLuIjSHklQvY%3D" alt="城市背景" class="w-full h-[50vh] object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-primary/80 to-secondary/60 flex items-center justify-center">
+                    <div class="text-center text-white p-4">
+                        <p class="text-sm uppercase tracking-wider mb-2">正策荣登《亚洲法律杂志》律所排名2025</p>
+                        <p class="text-lg font-light">Joint-Win Partners has been listed in the</p>
+                        <p class="text-lg font-light">Asian Legal Business Rankings 2025</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 公司简介 -->
+            <div class="container mx-auto px-4 py-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gradient mb-8">正策律师事务所</h2>
+                <p class="text-slate-700 mb-6 text-lg">
+                    专注于商业法律服务，提供全方位的法律解决方案。
+                </p>
+                <p class="text-slate-700 mb-6 text-lg">
+                    正策律师事务所是一家综合性律师事务所，在上海、北京、深圳、广州、杭州、南京、成都、武汉、西安、重庆、天津、苏州、宁波、青岛、大连、厦门、长沙、福州、济南、合肥、郑州、南宁、昆明、贵阳、兰州、西宁、银川、太原、石家庄、哈尔滨、长春、沈阳等地设有办公室，为客户提供全方位的法律服务。
+                </p>
+                <p class="text-slate-700 mb-6 text-lg">
+                    正策律师事务所的律师团队由经验丰富的专业人士组成，他们在各个法律领域拥有深厚的专业知识和丰富的实践经验，能够为客户提供高质量的法律服务。
+                </p>
+                <p class="text-gray-700">
+                    正策律师事务所致力于为客户提供专业、高效、全面的法律服务，帮助客户在复杂的法律环境中实现商业目标。
+                </p>
+                
+                <!-- 联系电话 -->
+                <div class="mt-10 p-6 bg-white rounded-xl shadow-card border border-slate-100">
+                    <p class="text-slate-700 flex items-center">
+                        <i class="fa fa-phone text-primary mr-3 text-xl"></i>
+                        <span class="text-lg font-medium">联系电话：021-60742766</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 新闻动态页面 (默认隐藏) -->
+        <section id="newsPage" class="hidden fade-in">
+            <div class="container mx-auto px-4 py-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gradient mb-8">正策动态</h2>
+                
+                <!-- 新闻搜索 -->
+                <div class="mb-10">
+                    <div class="relative max-w-2xl mx-auto">
+                        <input type="text" placeholder="搜索新闻..." class="w-full px-5 py-3 border border-slate-200 rounded-full focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent shadow-sm">
+                        <button class="absolute right-3 top-1/2 transform -translate-y-1/2 text-slate-400 hover:text-primary transition-custom">
+                            <i class="fa fa-search text-lg"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- 新闻列表 -->
+                <div class="space-y-8">
+                    <div class="bg-white rounded-xl shadow-card overflow-hidden card-hover">
+                        <div class="p-6">
+                        <h3 class="text-xl font-semibold text-primary mb-3">
+                            <a href="#" class="hover:text-accent transition-custom">正策关注 | 从忠实的家族信托到慈善事业的华人慈善家的慈善事业</a>
+                        </h3>
+                        <p class="text-slate-600 mb-4">
+                            正策律师事务所高级合伙人王芳律师受邀参加"2025家族信托与财富传承论坛"，并发表主题演讲。
+                        </p>
+                        <p class="text-slate-500 text-sm flex items-center">
+                            <i class="fa fa-calendar-o mr-2"></i>2025-06-20
+                        </p>
+                    </div>
+                    </div>
+                    
+                    <!-- 更多新闻条目 -->
+                    <div class="bg-white rounded-xl shadow-card overflow-hidden card-hover">
+                        <div class="p-6">
+                        <h3 class="text-xl font-semibold text-primary mb-3">
+                            <a href="#" class="hover:text-accent transition-custom">正策律师成功代理某重大商业诉讼案件</a>
+                        </h3>
+                        <p class="text-slate-600 mb-4">
+                            正策律师事务所 litigation 团队成功代理某跨国公司商业诉讼案件，为客户挽回巨额损失。
+                        </p>
+                        <p class="text-slate-500 text-sm flex items-center">
+                            <i class="fa fa-calendar-o mr-2"></i>2025-06-15
+                        </p>
+                    </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-card overflow-hidden card-hover">
+                        <div class="p-6">
+                        <h3 class="text-xl font-semibold text-primary mb-3">
+                            <a href="#" class="hover:text-accent transition-custom">正策律师事务所举办"数字经济与知识产权保护"研讨会</a>
+                        </h3>
+                        <p class="text-slate-600 mb-4">
+                            正策律师事务所于近日成功举办"数字经济与知识产权保护"研讨会，邀请业内专家共同探讨热点问题。
+                        </p>
+                        <p class="text-slate-500 text-sm flex items-center">
+                            <i class="fa fa-calendar-o mr-2"></i>2025-06-10
+                        </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系我们页面 (默认隐藏) -->
+        <section id="contactPage" class="hidden fade-in">
+            <div class="container mx-auto px-4 py-12">
+                <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gradient mb-8">联系我们</h2>
+                
+                <!-- 联系方式 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <!-- 上海办公室 -->
+                    <div class="bg-white p-8 rounded-xl shadow-card border border-slate-100 card-hover">
+                        <h3 class="text-xl font-semibold text-primary mb-6">上海</h3>
+                        <p class="text-slate-700 mb-3 flex items-start">上海市浦东新区陆家嘴环路1000号</p>
+                        <p class="text-slate-700 mb-3 flex items-start">正策大厦25楼</p>
+                        <p class="text-gray-700">电话：021-60742766</p>
+                        <p class="text-gray-700">邮箱：shanghai@joint-win.com</p>
+                    </div>
+                    
+                    <!-- 江苏办公室 -->
+                    <div class="bg-white p-8 rounded-xl shadow-card border border-slate-100 card-hover">
+                        <h3 class="text-xl font-semibold text-primary mb-6">江苏</h3>
+                        <p class="text-slate-700 mb-3 flex items-start">南京市秦淮区中山南路1号</p>
+                        <p class="text-slate-700 mb-3 flex items-start">正策广场30楼</p>
+                        <p class="text-gray-700">电话：025-84782666</p>
+                        <p class="text-gray-700">邮箱：nanjing@joint-win.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 页脚 -->
+            <footer class="bg-gradient-primary text-white py-10 mt-12">
+                <div class="container mx-auto px-4">
+                    <div class="flex flex-col md:flex-row justify-between items-center">
+                        <div class="mb-6 md:mb-0 text-center md:text-left">
+                            <div class="flex items-center justify-center md:justify-start mb-4">
+                                <img src="https://p11-doubao-search-sign.byteimg.com/labis/0591db6049691f6b5bdd1a775ab8f810~tplv-be4g95zd3a-image.jpeg?rk3s=542c0f93&x-expires=1763099571&x-signature=K6aY33w4ia9Rp6bk5TAh2kvnYFw%3D" alt="正策律师事务所" class="h-10 w-auto mr-3">
+                                <div>
+                                    <h3 class="text-xl font-bold">JOINT-WIN</h3>
+                                    <p class="text-sm text-slate-200">正策律师事务所</p>
+                                </div>
+                            </div>
+                            <p class="text-sm text-slate-300">Copyright © 2025 正策律师事务所 All rights reserved.</p>
+                            <p class="text-xs mt-1 text-slate-400">沪ICP备15046741号-1</p>
+                        </div>
+                        <div class="flex flex-col items-center md:items-end">
+                            <div class="flex space-x-4 mb-4">
+                                <a href="#" class="text-white hover:text-slate-200 transition-custom">
+                                    <i class="fa fa-weixin text-xl"></i>
+                                </a>
+                                <a href="#" class="text-white hover:text-slate-200 transition-custom">
+                                    <i class="fa fa-weibo text-xl"></i>
+                                </a>
+                                <a href="#" class="text-white hover:text-slate-200 transition-custom">
+                                    <i class="fa fa-linkedin text-xl"></i>
+                                </a>
+                            </div>
+                            <button class="bg-white bg-opacity-20 hover:bg-opacity-30 transition-custom p-3 rounded-full">
+                                <i class="fa fa-arrow-up"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </section>
+    </main>
+
+    <!-- 底部导航 -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 shadow-lg z-40">
+        <div class="container mx-auto">
+            <div class="flex justify-around">
+                <a href="#" class="nav-link flex flex-col items-center py-3 px-6 text-primary" data-target="homePage">
+                    <i class="fa fa-home text-xl"></i>
+                    <span class="text-xs mt-1 font-medium">首页</span>
+                </a>
+                <a href="#" class="nav-link flex flex-col items-center py-3 px-6 text-slate-500" data-target="newsPage">
+                    <i class="fa fa-newspaper-o text-xl"></i>
+                    <span class="text-xs mt-1 font-medium">新闻</span>
+                </a>
+                <a href="#" class="nav-link flex flex-col items-center py-3 px-6 text-slate-500" data-target="contactPage">
+                    <i class="fa fa-map-marker text-xl"></i>
+                    <span class="text-xs mt-1 font-medium">联系</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- JavaScript -->
+    <script>
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            // 添加页面淡入效果
+            document.body.classList.add('fade-in');
+            
+            // 数字增长动画函数
+            function animateCounter(element, target, duration = 2000) {
+                let startTimestamp = null;
+                const start = 0;
+                
+                function step(timestamp) {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    const value = Math.floor(progress * (target - start) + start);
+                    element.textContent = value.toLocaleString();
+                    
+                    if (progress < 1) {
+                        window.requestAnimationFrame(step);
+                    }
+                }
+                
+                window.requestAnimationFrame(step);
+            }
+            
+            // 监听滚动，触发数字动画
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counters = entry.target.querySelectorAll('.counter-value');
+                        counters.forEach(counter => {
+                            const target = parseInt(counter.getAttribute('data-target'));
+                            animateCounter(counter, target);
+                        });
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            // 观察数据统计区域
+            const statsSection = document.querySelector('.bg-gradient-primary');
+            if (statsSection) {
+                observer.observe(statsSection);
+            }
+            // 菜单切换
+            const menuToggle = document.getElementById('menuToggle');
+            const mainNav = document.getElementById('mainNav');
+            
+            menuToggle.addEventListener('click', function() {
+                mainNav.classList.toggle('hidden');
+            });
+            
+            // 语言切换
+            const langToggle = document.getElementById('langToggle');
+            let isChinese = true;
+            
+            langToggle.addEventListener('click', function() {
+                if (isChinese) {
+                    langToggle.textContent = '中文';
+                    isChinese = false;
+                    // 这里可以添加语言切换的逻辑
+                } else {
+                    langToggle.textContent = 'EN';
+                    isChinese = true;
+                    // 这里可以添加语言切换的逻辑
+                }
+            });
+            
+            // 底部导航切换页面
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('main > section');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // 更新导航链接样式
+                    navLinks.forEach(navLink => {
+                        navLink.classList.remove('text-primary');
+                        navLink.classList.add('text-gray-500');
+                    });
+                    this.classList.remove('text-gray-500');
+                    this.classList.add('text-primary');
+                    
+                    // 显示目标页面，隐藏其他页面
+                    const targetId = this.getAttribute('data-target');
+                    pages.forEach(page => {
+                        if (page.id === targetId) {
+                            page.classList.remove('hidden');
+                            page.classList.add('block');
+                        } else {
+                            page.classList.remove('block');
+                            page.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+            
+            // 导航菜单项点击事件
+            const navItems = document.querySelectorAll('#mainNav a');
+            
+            navItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // 根据菜单项文本判断跳转目标
+                    const text = this.textContent.trim();
+                    
+                    if (text.includes('首页')) {
+                        showPage('homePage', 0);
+                    } else if (text.includes('正策动态')) {
+                        showPage('newsPage', 1);
+                    } else if (text.includes('联系我们')) {
+                        showPage('contactPage', 2);
+                    }
+                    
+                    // 点击后关闭菜单
+                    mainNav.classList.add('hidden');
+                });
+            });
+            
+            // 显示指定页面的函数
+            function showPage(pageId, navIndex) {
+                // 更新导航链接样式
+                navLinks.forEach((navLink, index) => {
+                    if (index === navIndex) {
+                        navLink.classList.remove('text-slate-500');
+                        navLink.classList.add('text-primary');
+                    } else {
+                        navLink.classList.remove('text-primary');
+                        navLink.classList.add('text-slate-500');
+                    }
+                });
+                
+                // 显示目标页面，隐藏其他页面
+                pages.forEach(page => {
+                    if (page.id === pageId) {
+                        page.classList.remove('hidden');
+                        page.classList.add('block');
+                        // 添加淡入效果
+                        setTimeout(() => {
+                            page.classList.add('fade-in');
+                        }, 10);
+                    } else {
+                        page.classList.remove('block');
+                        page.classList.add('hidden');
+                        page.classList.remove('fade-in');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+    
